@@ -8,3 +8,4 @@ With a deep understanding of the Saudi market, we ensure our clients' online pla
 Whether you're launching a new business or scaling your existing one, CoreTK offers the tools and expertise to boost your digital footprint and achieve your goals.
 
 Choose CoreTK as your digital partner and experience growth like never before.[https://coreetk.com/](https://coreetk.com/)
+[https://coreetk.com/%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d9%85%d8%ad%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%af%d9%84%d9%8a%d9%84%d9%83-%d9%84%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1/](https://coreetk.com/%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d9%85%d8%ad%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%af%d9%84%d9%8a%d9%84%d9%83-%d9%84%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1/)
